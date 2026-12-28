@@ -30,13 +30,13 @@ main {
 }
 
 img {
-  width: clamp(152px, 32vmin, 224px);
+  width: clamp(200px, 42vmin, 288px);
   height: auto;
   filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.24));
 }
 
 h1 {
-  margin: 36px 0 0;
+  margin: 16px 0 0;
   font-size: clamp(2.6rem, 8vw, 4.5rem);
   font-weight: 750;
   letter-spacing: -0.04em;
@@ -44,7 +44,7 @@ h1 {
 }
 
 .tagline { margin: 14px 0 0; font-size: clamp(1.15rem, 3vw, 1.5rem); color: var(--muted); }
-.soon { margin: 32px 0 0; font-size: 1.1rem; font-weight: 650; color: var(--green); }
+.soon { max-width: 32em; margin: 32px 0 0; text-wrap: balance; font-size: 1.1rem; font-weight: 650; color: var(--green); }
 
 footer {
   display: flex;
