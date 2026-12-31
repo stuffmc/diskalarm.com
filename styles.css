@@ -26,6 +26,12 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--green); outlin
 .site-header nav, .site-footer nav { display: flex; flex-wrap: wrap; gap: 6px 22px; }
 .site-header nav a { font-size: 0.94rem; font-weight: 600; text-decoration: none; }
 .site-header nav a:hover, .site-header nav a[aria-current] { text-decoration: underline; }
+.languages { position: relative; padding: 0; border: 0; border-radius: 0; background: none; font-size: 0.94rem; font-weight: 600; }
+.languages summary { padding: 0; font-weight: 600; }
+.languages div { position: absolute; z-index: 1; top: calc(100% + 8px); right: 0; display: grid; min-width: 13em; padding: 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18); }
+.languages div a { padding: 7px 12px; border-radius: 8px; }
+.languages div a:hover { background: color-mix(in srgb, var(--green) 11%, transparent); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.15rem; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; }
 .site-footer { margin-top: 72px; border-top: 1px solid var(--line); font-size: 0.86rem; color: var(--muted); }
 
@@ -41,17 +47,19 @@ section { padding-top: 72px; }
 .window { margin-top: 48px; border-radius: 16px; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.26); }
 
 .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
-.features li, details { border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+.features li, #questions details { border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
 .features li { padding: 20px 22px; }
 .features h3 { margin: 0 0 6px; font-size: 1.08rem; }
 .features p { margin: 0; color: var(--muted); }
 
-details { padding: 0 22px; }
-details + details { margin-top: 12px; }
-summary { padding-block: 16px; font-weight: 650; cursor: pointer; }
-details p { margin: 0 0 16px; color: var(--muted); }
+#questions details { padding: 0 22px; }
+#questions details + details { margin-top: 12px; }
+summary { cursor: pointer; }
+#questions summary { padding-block: 16px; font-weight: 650; }
+#questions details p { margin: 0 0 16px; color: var(--muted); }
 
 .legal { max-width: 720px; padding-top: 32px; }
+.legal h1 { overflow-wrap: break-word; hyphens: auto; }
 .legal h1 { font-size: clamp(2.3rem, 6vw, 3.2rem); }
 .legal .tagline { font-size: 1.1rem; }
 .legal h2 { margin: 36px 0 8px; font-size: 1.35rem; }
@@ -59,6 +67,11 @@ details p { margin: 0 0 16px; color: var(--muted); }
 .legal a { color: var(--green); }
 .legal .summary { margin: 24px 0 0; padding: 16px 20px; border-radius: 16px; background: color-mix(in srgb, var(--green) 11%, transparent); }
 
+@media (max-width: 640px) {
+  .site-header { position: relative; }
+  .languages { position: static; }
+  .languages div { top: calc(100% - 12px); right: 0; left: 0; grid-template-columns: 1fr 1fr; }
+}
 @media (prefers-color-scheme: dark) {
   :root { --paper: #141715; --card: #1d211e; --ink: #f0f4f0; --muted: #a9b3ab; --line: rgba(240, 244, 240, 0.14); --green: #5fe04c; }
 }
