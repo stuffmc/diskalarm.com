@@ -3,32 +3,68 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Disk Alarm — Coming soon</title>
-    <meta name="description" content="Tell me before it’s too late! Your beloved Mac app will be back with a major update soon.">
+    <title>Disk Alarm — Tell me before it’s too late!</title>
+    <meta name="description" content="Disk Alarm warns you before a disk on your Mac is full: in the menu bar, with a notification, or by email.">
     <meta name="author" content="Manuel Carrasco Molina">
     <meta property="og:site_name" content="Disk Alarm">
-    <meta property="og:title" content="Disk Alarm — Coming soon">
-    <meta property="og:description" content="Tell me before it’s too late! Your beloved Mac app will be back with a major update soon.">
+    <meta property="og:title" content="Disk Alarm — Tell me before it’s too late!">
+    <meta property="og:description" content="Disk Alarm warns you before a disk on your Mac is full: in the menu bar, with a notification, or by email.">
     <meta property="og:url" content="https://diskalarm.objcgn.com/">
     <meta property="og:image" content="https://diskalarm.objcgn.com/images/og.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:dnt" content="on">
     <link rel="canonical" href="https://diskalarm.objcgn.com/">
     <link rel="icon" href="images/icon-256.png" type="image/png">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <main>
-      <img src="images/icon-576.png" alt="" width="288" height="288">
-      <h1>Disk Alarm</h1>
-      <p class="tagline">Tell me before it’s too late!</p>
-      <p class="soon">Your beloved Mac app will be back with a major update soon</p>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Disk Alarm home"><img src="images/icon-256.png" alt="" width="44" height="44"><span>Disk Alarm</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#questions">Questions</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <img src="images/icon-576.png" alt="" width="288" height="288">
+        <h1>Disk Alarm</h1>
+        <p class="tagline">Tell me before it’s too late!</p>
+        <p class="lead">Your Mac tells you when a disk is full. Disk Alarm tells you before that, while you still have time to clean up.</p>
+        <p class="soon">Version 2.1 is coming to the Mac App Store soon</p>
+        <img class="window" src="images/window.png" alt="The Disk Alarm window with two disks: Photos is below its limit and red, Camera Card has enough space and is green" width="640" height="440">
+      </section>
+      <section id="features" aria-labelledby="features-title">
+        <h2 id="features-title">What it does</h2>
+        <ul class="features">
+          <li><h3>Your limit for each disk</h3><p>Choose how much space has to stay free. Below that, Disk Alarm warns you.</p></li>
+          <li><h3>More than the startup disk</h3><p>Add external disks, network volumes and Time Capsules too.</p></li>
+          <li><h3>In the menu bar</h3><p>See every disk with a green or red bar. If you like, show the free space right in the menu bar.</p></li>
+          <li><h3>Notifications and sound</h3><p>Disk Alarm shows a notification and plays a sound, and tells you when your Mac is muted.</p></li>
+          <li><h3>Email when you’re away</h3><p>Let Mail or Mailplane on your Mac send you an email. While a disk stays full, you get at most one a day.</p></li>
+          <li><h3>Nothing leaves your Mac</h3><p>No account and no server. The only thing it sends is the email you asked for.</p></li>
+        </ul>
+      </section>
+      <section id="questions" aria-labelledby="questions-title">
+        <h2 id="questions-title">Questions</h2>
+        <details><summary>Which Macs does it run on?</summary><p>Disk Alarm 2.1 needs OS X 10.11 El Capitan or later. It runs natively on Macs with Apple silicon and with Intel.</p><p>If you have an older Mac, write to <a href="mailto:support@objcgn.com">support@objcgn.com</a>.</p></details>
+        <details><summary>Why does the Finder show more free space?</summary><p>The Finder also counts space that macOS can free up when it needs to, for example from local Time Machine backups. Disk Alarm counts what is free right now.</p></details>
+        <details><summary>Can it still send email through Sparrow?</summary><p>No. Sparrow was discontinued years ago, so version 2.1 works with Mail and Mailplane. If you still need Sparrow, keep your previous version of Disk Alarm or <a href="mailto:support@objcgn.com">write to us</a>.</p></details>
+        <details><summary>What’s next?</summary><p>An all-new Disk Alarm. It will need macOS 26 or later.</p></details>
+      </section>
     </main>
-    <footer>
+    <footer class="site-footer">
       <span>© 2011–2026 Manuel Carrasco Molina</span>
-      <a href="mailto:support@objcgn.com">Support</a>
+      <nav aria-label="Footer navigation">
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@objcgn.com">Support</a>
+        <a href="https://objcgn.com">objcgn.com</a>
+      </nav>
     </footer>
   </body>
 </html>
